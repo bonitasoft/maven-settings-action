@@ -11,7 +11,7 @@ runs:
   using: composite
   steps:
     - name: Retrieve Artifactory secrets from Keeper
-      uses: Keeper-Security/ksm-action@v1
+      uses: Keeper-Security/ksm-action@v2
       with:
         keeper-secret-config: ${{ inputs.keeper-secret-config }}
         secrets: |
